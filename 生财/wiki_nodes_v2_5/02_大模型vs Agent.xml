@@ -1,0 +1,118 @@
+<!-- title: 大模型 vs Agent — 聊天的是脑子, 做事的是手脚 | source_chunk: 1 | timestamp: 00:10:00-00:20:00 | style: v2.5 -->
+<h1><b><span text-color="rgb(216,57,49)">🧠 大模型 vs Agent — 脑子和手脚的二分法</span></b></h1>
+<p></p>
+<p><b><span background-color="rgba(255,246,122,0.8)" text-color="rgb(216,57,49)">聊天的叫大模型, 是脑子; 做事的叫 Agent, 是手脚。</span></b></p>
+<p></p>
+<p>这是三金整堂课对新手最关键的一次"概念清场"。</p>
+<p></p>
+<p>直播评论区在这一刻刷屏 — Cloud Code 是什么? Codex 是什么? OpenCloud 又是什么?</p>
+<p></p>
+<p>三金没有逐个解释。</p>
+<p></p>
+<p><b><span text-color="rgb(36,91,219)">他直接给了一个二分法, 让新手在一堆名词里立刻找到锚点。</span></b></p>
+<p></p>
+<h3><b><span text-color="rgb(222,120,2)">为什么要做这个区分</span></b></h3>
+<p></p>
+<p>三金开场就预判了新手的焦虑点 ↓</p>
+<p></p>
+<p><i>"听不懂是因为什么? 有 Cloud、ChatGPT, 还有 Cloud Code、Codex、OpenCloud 这么多东西, 听得懂才有鬼来。一个新手听得懂这些, 那他就不能称之为新手。"</i></p>
+<p></p>
+<p>他的判断很直接 — 你听不懂这些名词没关系。</p>
+<p></p>
+<p><b><span text-color="rgb(36,91,219)">你只要知道哪些是"聊天的"、哪些是"做事的", 就能听懂这堂课 80% 的内容。</span></b></p>
+<p></p>
+<hr/>
+<p></p>
+<h3><b><span text-color="rgb(222,120,2)">🆚 第一类: 聊天的 = 脑子</span></b></h3>
+<p></p>
+<p>定义非常精炼:</p>
+<p></p>
+<p><i>"我发文字给他, 他给我回复 — 这就是聊天的。"</i></p>
+<p></p>
+<p>清单 (按三金口播顺序):</p>
+<p></p>
+<p>· <b>ChatGPT</b> — OpenAI 出的, 综合能力强</p>
+<p>· <b>Claude</b> — Anthropic 出的, 原来注重编程, 现在文字能力也很强</p>
+<p>· <b>DeepSeek</b> — 国内, 可替代 ChatGPT</p>
+<p>· <b>豆包</b> — 字节出品, 国内可顶替</p>
+<p>· <b>Gemini</b> — Google, 原来上下文能力强</p>
+<p>· <b>Kimi</b> — 月之暗面, 国内大模型</p>
+<p></p>
+<p><b><span background-color="rgba(255,246,122,0.8)" text-color="rgb(216,57,49)">聊天用的叫大模型, 大模型是脑子。</span></b></p>
+<p></p>
+<p>给文字, 回文字, 仅此而已。</p>
+<p></p>
+<h3><b><span text-color="rgb(222,120,2)">🚀 第二类: 做事的 = 手脚</span></b></h3>
+<p></p>
+<p>这一类才是进阶部分反复要用到的:</p>
+<p></p>
+<p><i>"做事的就是我们讲的 Agent。它能操作你的电脑去帮你新建文件夹、写 PPT、写 Excel 表、写文字内容。"</i></p>
+<p></p>
+<p>清单:</p>
+<p></p>
+<p>· <b>Codex</b> — OpenAI 出的 Agent, 用 ChatGPT 当脑子</p>
+<p>· <b>Cloud Code</b> — Anthropic 出的 Agent, 用 Claude 当脑子</p>
+<p>· <b>OpenCloud</b> (小龙虾) — 第三方, 能操作电脑、网页等</p>
+<p></p>
+<p>三金对 Codex 和 Cloud Code 的区别讲得非常清楚:</p>
+<p></p>
+<p><b><span text-color="rgb(36,91,219)">Codex ≈ Cloud Code, 功能一样, 区别只是"接的脑子不同"。</span></b></p>
+<p></p>
+<p>他还顺手补了一句小评价:</p>
+<p></p>
+<p><i>"Codex 用的是 ChatGPT 模型, 在写内容写文案的时候, 能力稍微弱一点点。"</i></p>
+<p></p>
+<h3><b><span text-color="rgb(222,120,2)">手脚必须接脑子 — 这对知识库为什么重要</span></b></h3>
+<p></p>
+<p>三金接着抛出第二个核心定义:</p>
+<p></p>
+<p><i>"做事的这些工具, 你得有脑子吧? 你得接上脑子才能干活。Cloud Code 比较开放, 可以接 Cloud 的脑子, 也可以接 ChatGPT、Gemini、千问、Kimi 等等。"</i></p>
+<p></p>
+<p>这一段透露了三个关键信息:</p>
+<p></p>
+<ol>
+<li>Agent 必须接大模型才能干活 — 没脑子就不能动手</li>
+<li>Cloud Code 比较开放, 可以混搭多个脑子</li>
+<li>名字不重要, 关键是知道"它属于哪一类"</li>
+</ol>
+<p></p>
+<p>为什么这对知识库重要? 因为知识库有两种关键操作 ↓</p>
+<p></p>
+<p>· <b>问答类操作</b> (检索、总结、生成内容) — 聊天 AI 就够</p>
+<p>· <b>跨工具自动化</b> (新建文件、读本地文件夹、同步进飞书、生成 Skill) — 必须 Agent</p>
+<p></p>
+<p>三金用吴恩达 AI for Everyone 课程做演示时, 直接点破:</p>
+<p></p>
+<p><b><span background-color="rgba(255,246,122,0.8)" text-color="rgb(216,57,49)">"翻译后的内容新建一个文件保存"这一步, 只能用 Agent。聊天 AI 做不到。</span></b></p>
+<p></p>
+<p>也就是说, 用 Agent 时它能 "看完资料 → 新建笔记 → 同步到飞书 → 返回链接给你", 这是聊天 AI 做不到的闭环。</p>
+<p></p>
+<p><b><span text-color="rgb(36,91,219)">这也是为什么进阶玩法一定要装 Codex 或 Cloud Code。</span></b></p>
+<p></p>
+<hr/>
+<p></p>
+<h3><b><span text-color="rgb(222,120,2)">💡 Skill = 预制菜 (两类 AI 的桥梁)</span></b></h3>
+<p></p>
+<p>直播评论里有同学问 Skill 是什么, 三金初步回答:</p>
+<p></p>
+<p><i>"Skill 就是一个工作流程, 让 AI 根据你的 Skill 去干活。"</i></p>
+<p></p>
+<p>后面引用了博博老师线下课的比喻进一步细化:</p>
+<p></p>
+<p><b><span text-color="rgb(36,91,219)">Skill 可以理解为预制菜, 让 AI 根据这个预制菜帮你做菜。</span></b></p>
+<p></p>
+<p>Skill 是连接"脑子"和"手脚"的桥梁:</p>
+<p></p>
+<p>你把方法论写成 Skill (预制菜) → Agent 拿到 Skill → 调用脑子 → 按你定义的流程一步一步做下来。</p>
+<p></p>
+<h3><b><span text-color="rgb(222,120,2)">✅ 新手最该记住的三句话</span></b></h3>
+<p></p>
+<ol>
+<li>聊天的 = 脑子 (ChatGPT / Claude / DeepSeek / 豆包 / Gemini / Kimi)</li>
+<li>做事的 = 手脚 (Codex / Cloud Code / OpenCloud)</li>
+<li>手脚必须接脑子, Skill 是预制菜</li>
+</ol>
+<p></p>
+<p>三金最后给的安全感:</p>
+<p></p>
+<p><b><span text-color="rgb(36,91,219)">其他听不懂就不听, 没关系, 也不重要。</span></b></p>

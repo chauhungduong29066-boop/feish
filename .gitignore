@@ -1,0 +1,49 @@
+# 视频/音频原始文件 (太大, 不进 git)
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.srt
+生财/chunks/
+生财/transcripts/chunks/
+
+# 转录中间产物 (可重生成, 别污染 history)
+生财/transcripts/*.txt
+生财/transcripts/*.json
+生财/transcripts/sensevoice_run.log
+生财/transcripts/chunked_run.log
+
+# Secrets / 飞书凭据 (绝对不能进 git)
+config/base.json
+*.api-config.md
+.env
+*.token
+**/knowledge/.api-config.md
+
+# Phase 0 + sample 临时 docx
+生财/tmp_v25.xml
+生财/test_sample/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# 运行时日志 / pid
+logs/
+*.pid
+*.log
+
+# 会话导出 (/export 生成)
+feishu.txt
+*.conversation.txt
+
+# 已推送飞书后的截图存档 (本地参考用, 不进 git)
+生财/screenshots/

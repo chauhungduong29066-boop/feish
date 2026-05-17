@@ -1,0 +1,29 @@
+[
+  {"type": "text", "name": "事项名称"},
+  {"type": "datetime", "name": "提醒时间", "style": {"format": "yyyy-MM-dd HH:mm"}},
+  {"type": "select", "name": "状态", "multiple": false, "options": [
+    {"name": "未提醒", "hue": "Blue"},
+    {"name": "已提醒", "hue": "Yellow"},
+    {"name": "已完成", "hue": "Green"},
+    {"name": "已忽略", "hue": "Gray"}
+  ]},
+  {"type": "text", "name": "备注"},
+  {"type": "select", "name": "分类", "multiple": false, "options": [
+    {"name": "学习", "hue": "Purple"},
+    {"name": "工作", "hue": "Blue"},
+    {"name": "生活", "hue": "Green"}
+  ]},
+  {"type": "select", "name": "优先级", "multiple": false, "options": [
+    {"name": "高", "hue": "Red"},
+    {"name": "中", "hue": "Orange"},
+    {"name": "低", "hue": "Gray"}
+  ]},
+  {"type": "select", "name": "重复规则", "multiple": false, "options": [
+    {"name": "一次性", "hue": "Gray"},
+    {"name": "每日", "hue": "Blue"},
+    {"name": "每周一", "hue": "Turquoise"},
+    {"name": "每月1号", "hue": "Purple"},
+    {"name": "自定义RRULE", "hue": "Orange"}
+  ]},
+  {"type": "text", "name": "自定义RRULE"}
+]
